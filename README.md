@@ -18,6 +18,10 @@ Update with `scoop update quickai`.
 
 The download is about 47 MB: the application alone. On the first start it offers a llama.cpp build suited to
 your graphics card, and models, to download.
+Running models needs Microsoft's Visual C++ runtime. Many PCs already have it; if you see "VCRUNTIME140.dll was
+not found", or a model does not start, install [Microsoft's Visual C++ runtime (x64)](https://aka.ms/vs/17/release/vc_redist.x64.exe)
+and open QuickAI again.
+
 The exe is not code-signed, so Windows SmartScreen may warn the first time it runs.
 
 ## How this bucket is kept current
